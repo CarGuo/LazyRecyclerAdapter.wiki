@@ -191,6 +191,7 @@ xRecycler.setRefreshHeader(new CustomRefreshHeader(this));
 xRecycler.setFootView(new CustomLoadMoreFooter(this));
 ```
 
+#### 更多使用请看DEMO，接口文档请看右侧选择栏。
 
 ### 三、注意事项
 1、混淆的时候主要不能混淆了Holder类。
