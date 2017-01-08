@@ -94,7 +94,7 @@ adapteradapter = new CommonRecyclerAdapter(this, commonRecyclerManager, datas);
 ```
 
 
-### 二、各种事情场景描述
+### 二、各种使用场景描述
 
 #### 1、普通列表
 
