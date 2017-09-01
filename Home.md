@@ -28,6 +28,8 @@
 
 * **BindDecorationBuilder** ：可以构造出大多数时候都通用的分割线。
 
+#### [API接口](https://github.com/CarGuo/LazyRecyclerAdapter/wiki/BindSuperAdapterManager的API)
+
 ### 三、使用方式
 
 1、使用过程主要是配置**BindSuperAdapterManager**，通过各种配置让**BindSuperAdapter**实现多功能效果。
